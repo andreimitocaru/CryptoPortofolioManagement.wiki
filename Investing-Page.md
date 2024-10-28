@@ -21,18 +21,18 @@ Only the first day of each month is available as a selectable date, as the datab
 **Results Table**
 After configuring an investment, the application generates a results table that displays the investment's monthly performance, starting from the initial investment date up to the current date. Each row in the table includes:
 
-**Month**: The month of the investment performance data.
-**Invested Amount**: The original investment amount for that month.
-**Crypto Amount**: Calculated by dividing the invested amount by the historical price of the cryptocurrency on the start date.
-**Current Value**: Calculated by multiplying the crypto amount by the cryptocurrency’s price in that month.
-**ROI (Return on Investment)**: Calculated by subtracting the invested amount from the current value for that month.
+* **Month**: The month of the investment performance data.
+* **Invested Amount**: The original investment amount for that month.
+* **Crypto Amount**: Calculated by dividing the invested amount by the historical price of the cryptocurrency on the start date.
+* **Current Value**: Calculated by multiplying the crypto amount by the cryptocurrency’s price in that month.
+* **ROI (Return on Investment)**: Calculated by subtracting the invested amount from the current value for that month.
 
 **Portfolio Summary**
 Below the results table, three summary values are displayed:
 
-**Total Invested Amount**: The cumulative amount invested across all selected months, as specified.
-**Total Value Today**: The total value of the portfolio today, calculated by summing the current value of each cryptocurrency based on the latest prices.
-**Overall ROI**: Calculated as 
+* **Total Invested Amount**: The cumulative amount invested across all selected months, as specified.
+* **Total Value Today**: The total value of the portfolio today, calculated by summing the current value of each cryptocurrency based on the latest prices.
+* **Overall ROI**: Calculated as 
 (
 Total Value Today
 −
