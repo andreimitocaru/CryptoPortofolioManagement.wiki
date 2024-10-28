@@ -1,9 +1,0 @@
-The CryptoPortfolioManagement Blazor Application is a simulator of what should be a cryptocurrencies investments portfolio.
-
-You can select a start date for your investment, the cryptocurrency and the amount of money you want to invest. The maximum historical start date is 1st of January 2024 as the historical data is obtained from Coingecko API and this is a limitation for the demo API Key. Also, you should select only the first day of the month, as only these values are stored in the database. The cryptocurrency list you can simulate an investment is: "BTC", "ETH", "LTC", "SOL", "XRP".
-
-The results are showed in a table, for every month from the start date of the investment until today. So, the table contains the **month**, **the invested amount**, the **crypto amount** which is obtained by dividing the invested amount with the historical price for the start date of the investment, the **currentValue** which is calculated by multiplicating the crypto amount with the price of the crypto in that month and the **ROI** which is obtained by decreasing from the current value of that month the invested amount.
-
-Also, below the table, there are three calculated values for the portfolio: **Total Invested Amount** which is self explanatory, **Total Value Today** which is a sum of multiplications of the invested amount and the current price of the currency for every investment and **Overall ROI** which is obtained by dividing the difference from Total Value Today and Total Invested Amount by Total Invested Amount.
-
-The prices for the crypto currencies are seeded when starting the application only if there aren't any price history for every crypto currency in the database.
